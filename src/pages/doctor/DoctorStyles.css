@@ -1,0 +1,180 @@
+/* Premium Doctor Styles */
+
+.doctor-page-container {
+  width: 100%;
+  animation: fadeIn 0.4s ease-out;
+}
+
+.doctor-page-title {
+  color: var(--text-main);
+  margin-top: 0;
+  margin-bottom: 2rem;
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* Action Groups */
+.action-group {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* Dynamic Forms */
+.dynamic-list-container {
+  margin-bottom: 1.5rem;
+  background-color: var(--bg-main);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  border: 1px solid var(--border-light);
+}
+
+.dynamic-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr auto;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  align-items: flex-start;
+  background-color: var(--bg-card);
+  padding: 1rem;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.dynamic-row:last-child {
+  margin-bottom: 0;
+}
+
+.btn-remove {
+  padding: 0.5rem 0.75rem;
+  color: var(--status-cancelled-text);
+  background-color: var(--status-cancelled-bg);
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  font-weight: 600;
+  transition: all var(--transition-fast);
+  margin-top: 28px; /* Align with inputs */
+}
+
+.btn-remove:hover {
+  background-color: #fecdd3; /* Darker red */
+}
+
+.btn-add-row {
+  margin-top: 1rem;
+  background-color: var(--bg-main);
+  color: var(--primary);
+  border: 1px dashed var(--primary);
+  padding: 0.75rem;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  transition: all var(--transition-fast);
+}
+
+.btn-add-row:hover {
+  background-color: var(--primary-light);
+}
+
+.textarea-input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 2px solid var(--border-light);
+  border-radius: var(--radius-md);
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: var(--text-main);
+  resize: vertical;
+  background-color: var(--bg-main);
+  transition: border-color var(--transition-fast);
+}
+
+.textarea-input:focus {
+  outline: none;
+  border-color: var(--primary);
+}textarea:focus,
+.doctor-form select:focus {
+  outline: none;
+  border-color: #1a7c64;
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* Dynamic Medicine Rows */
+.medicines-section {
+  margin-bottom: 1.5rem;
+}
+
+.medicine-headers {
+  display: grid;
+  grid-template-columns: 2fr 1.5fr 1.5fr auto;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.medicine-headers label {
+  margin-bottom: 0;
+  font-size: 0.85rem;
+}
+
+.medicine-row {
+  display: grid;
+  grid-template-columns: 2fr 1.5fr 1.5fr auto;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  align-items: start;
+}
+
+.btn-add-medicine {
+  background-color: #e2e8f0;
+  color: #475569;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  margin-bottom: 1.5rem;
+}
+
+.btn-add-medicine:hover {
+  background-color: #cbd5e1;
+}
+
+.btn-remove-medicine {
+  background-color: transparent;
+  color: #ef4444;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  padding: 0.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-remove-medicine:hover {
+  color: #b91c1c;
+}
+
+.btn-save {
+  background-color: #2e9f76;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.btn-save:hover {
+  background-color: #1a7c64;
+}
+
+.btn-save:disabled {
+  background-color: #94a3b8;
+  cursor: not-allowed;
+}
